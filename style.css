@@ -641,6 +641,13 @@ footer {
   gap: 0.8rem;
 }
 .footer-logo { height: 44px; width: auto; }
+.footer-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.25rem;
+  text-align: right;
+}
 
 /* Ícone do Instagram (contorno, herda a cor do texto) */
 .ig-icon {
@@ -654,12 +661,17 @@ footer {
 .footer-social {
   display: inline-flex;
   align-items: center;
-  justify-content: center;
-  width: 40px; height: 40px;
+  gap: 0.5rem;
+  min-height: 40px;
+  padding: 0 1rem 0 0.8rem;
   margin-left: 0.75rem;
   border: 1px solid rgba(255, 255, 255, 0.2);
-  border-radius: 50%;
-  color: rgba(255, 255, 255, 0.75);
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 400;
+  letter-spacing: 0.03em;
+  text-decoration: none;
+  color: rgba(255, 255, 255, 0.8);
   transition: color var(--transition), border-color var(--transition), background var(--transition);
 }
 .footer-social:hover {
@@ -761,6 +773,9 @@ footer {
     align-items: flex-start;
     padding: 2.5rem var(--pad-x) 6.5rem;
   }
+  .footer-info { align-items: flex-start; text-align: left; }
+  .footer-sep { display: none; }
+  .footer-cnpj { display: block; }
 }
 
 /* Celulares */
