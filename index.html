@@ -68,7 +68,7 @@
         <div class="hero-image-side">
           <div class="hero-img-placeholder">
             <img
-              src="IMG/amubra-1.jpg"
+              src="IMG/amubra-2.jpg"
               alt="Dr. Daniel Henrique Saldanha Cavalcante, presidente da AMUBRA, em seu escritório"
               class="hero-img"
               width="2000"
@@ -148,7 +148,7 @@
         <div class="about-image-wrap reveal">
           <div class="about-img-placeholder">
             <img
-              src="IMG/amubra-2.jpg"
+              src="IMG/amubra-1.jpg"
               alt="Dr. Daniel Henrique Saldanha Cavalcante, presidente da AMUBRA"
               class="about-img"
               width="2000"
@@ -295,8 +295,10 @@
       document.addEventListener("keydown", (e) => {
         if (e.key === "Escape") setMenu(false);
       });
-      window.addEventListener("resize", () => {
-        if (window.innerWidth > 900) setMenu(false);
+      // Fecha o menu só quando a tela passa para o layout de desktop
+      const desktopMQ = window.matchMedia("(min-width: 901px)");
+      desktopMQ.addEventListener("change", (e) => {
+        if (e.matches) setMenu(false);
       });
 
       // Ao clicar num serviço, já seleciona a área no formulário

@@ -61,9 +61,17 @@ nav {
 }
 nav.scrolled {
   background: rgba(0, 17, 57, 0.97);
+  box-shadow: 0 1px 0 rgba(33, 176, 114, 0.25);
+}
+/* O desfoque fica numa camada própria: se fosse aplicado no <nav>,
+   o menu mobile (position: fixed) ficaria preso à altura da barra */
+nav.scrolled::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
-  box-shadow: 0 1px 0 rgba(33, 176, 114, 0.25);
 }
 .nav-logo {
   display: flex;
